@@ -1,0 +1,40 @@
+# macOS
+.DS_Store
+
+# Xcode user state
+*.xcuserstate
+xcuserdata/
+*.xcuserdatad/
+
+# Xcode build artifacts
+build/
+DerivedData/
+*.o
+*.lo
+*.a
+*.dylib
+*.so
+
+# Swift Package Manager
+.swiftpm/
+.build/
+Package.resolved
+
+# CocoaPods / Carthage (just in case)
+Pods/
+Carthage/Build/
+Carthage/Checkouts/
+
+# Logs and dumps
+*.log
+*.dSYM/
+
+# Local config that may contain device MAC / serial
+configurations.json
+
+# Distribution staging (do not commit binaries)
+dist/
+
+# Bug reports / HCI snoop logs (contain PII)
+bugreport*
+btsnoop*
