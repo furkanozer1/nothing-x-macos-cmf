@@ -4,6 +4,14 @@ A macOS menu-bar companion app for **CMF Headphone Pro** (model B175, codename _
 
 This is a fork of [eldandelion/nothing-x-macos](https://github.com/eldandelion/nothing-x-macos) (Daniel's 0.2.0-alpha), which is itself a fork of [arunavo4/nothing-x-macos](https://github.com/arunavo4/nothing-x-macos) (Arunavo Ray's original Nothing Ear (1) work).
 
+## Download
+
+Grab the latest pre-built `.app` from the [**Releases page**](https://github.com/furkanozer1/nothing-x-macos-cmf/releases/latest):
+
+1. Download `Nothing-X-MacOS-CMF-vX.Y.Z.zip`
+2. Unzip and drag `Nothing X MacOS.app` to your `Applications` folder
+3. **First launch:** right-click the app → **Open** → **Open** (the build is ad-hoc signed, so Gatekeeper needs an explicit override the first time)
+
 ## What this fork adds
 
 Targeted at **CMF Headphone Pro** specifically — the original was earbud-only.
@@ -40,18 +48,6 @@ If a previous saved-device entry confuses the new code:
 ```
 rm "~/Library/Containers/com.arunavoray.Nothing-X-MacOS/Data/Documents/configurations.json"
 ```
-
-### Adding your own headphone artwork
-
-Drop renders into `Nothing X MacOS/Assets.xcassets/cmf_headphone_pro.imageset/`, keeping the existing filenames:
-
-| File                          | Scale | Suggested size  |
-| ----------------------------- | ----- | --------------- |
-| `cmf_headphone_pro.png`       | 1x    | ~120 × 120 px   |
-| `cmf_headphone_pro_2x.png`    | 2x    | ~240 × 240 px   |
-| `cmf_headphone_pro_3x.png`    | 3x    | ~360 × 360 px   |
-
-Rebuild after replacing.
 
 ## How the protocol work was done
 
